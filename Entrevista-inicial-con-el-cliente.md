@@ -34,6 +34,8 @@ Abrimos la barrera para que el coche pueda salir del parking
 Poder visualizar el numero de plazas disponibles que hay.
 
 
+![](sistema.png)
+
 Datos técnicos:
 
 Si diseñará el sistema usando Python
