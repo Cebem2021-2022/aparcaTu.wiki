@@ -31,6 +31,8 @@ Volvemos a reconocer el matricula con otra cámara
 Comprobamos si ha efectuado el pago correctamente
 Abrimos la barrera para que el coche pueda salir del parking
 
+Poder visualizar el numero de plazas disponibles que hay.
+
 
 Datos técnicos:
 
