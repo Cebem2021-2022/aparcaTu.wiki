@@ -34,7 +34,7 @@ Abrimos la barrera para que el coche pueda salir del parking
 Poder visualizar el numero de plazas disponibles que hay.
 
 
-![](/sistema.png)
+![](https://github.com/Cebem2021-2022/aparcaTu/blob/main/sistema.png)
 
 Datos técnicos:
 
