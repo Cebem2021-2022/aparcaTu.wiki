@@ -5,3 +5,5 @@ Port: 5432
 User: pi
 
 Password: DAM2
+
+![](https://github.com/Cebem2021-2022/aparcaTu/blob/main/diagrama-BD.png)
