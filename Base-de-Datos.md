@@ -6,4 +6,4 @@ User: pi
 
 Password: DAM2
 
-![](https://github.com/Cebem2021-2022/aparcaTu/blob/main/diagrama-BD.png)
+![](https://github.com/Cebem2021-2022/aparcaTu/blob/main/script-bd/diagrama-BD.png)
