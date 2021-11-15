@@ -1,4 +1,4 @@
-IP fija de la raspberry: 10.101.2.250
+IP fija de la raspberry: 10.101.11.250
 
 Usuario: pi
 
